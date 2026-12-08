@@ -115,6 +115,7 @@ java FileName
 | [2097-valid-arrangement-of-pairs](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2140-solving-questions-with-brainpower](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2140-solving-questions-with-brainpower/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
+| [2256-minimum-average-difference](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -593,6 +594,7 @@ java FileName
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1872-stone-game-viii](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/1872-stone-game-viii/) | Hard |
+| [2256-minimum-average-difference](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [3312-sorted-gcd-pair-queries](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3364-minimum-positive-sum-subarray](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3578-count-partitions-with-max-min-difference-at-most-k/) | Medium |
