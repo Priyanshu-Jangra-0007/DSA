@@ -803,6 +803,7 @@ java FileName
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |
