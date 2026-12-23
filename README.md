@@ -69,6 +69,7 @@ java FileName
 | [0189-rotate-array](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0189-rotate-array/) | Medium |
 | [0198-house-robber](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0213-house-robber-ii/) | Medium |
+| [0283-move-zeroes](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0322-coin-change](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0322-coin-change/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0410-split-array-largest-sum/) | Hard |
@@ -294,6 +295,7 @@ java FileName
 | ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0189-rotate-array/) | Medium |
+| [0283-move-zeroes](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0344-reverse-string](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0344-reverse-string/) | Easy |
 | [0455-assign-cookies](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0455-assign-cookies/) | Easy |
