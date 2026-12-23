@@ -67,6 +67,7 @@ java FileName
 | [0134-gas-station](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0134-gas-station/) | Medium |
 | [0135-candy](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0135-candy/) | Hard |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0169-majority-element](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0189-rotate-array/) | Medium |
 | [0198-house-robber](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0213-house-robber-ii/) | Medium |
@@ -315,6 +316,7 @@ java FileName
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0455-assign-cookies](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0455-assign-cookies/) | Easy |
@@ -555,6 +557,7 @@ java FileName
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0169-majority-element](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0169-majority-element/) | Easy |
 | [0912-sort-an-array](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0912-sort-an-array/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
@@ -584,6 +587,7 @@ java FileName
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0169-majority-element/) | Easy |
 | [0912-sort-an-array](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0912-sort-an-array/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2029-stone-game-ix](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2029-stone-game-ix/) | Medium |
@@ -598,6 +602,7 @@ java FileName
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0001-two-sum/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0169-majority-element](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0740-delete-and-earn](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0740-delete-and-earn/) | Medium |
@@ -982,4 +987,8 @@ java FileName
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
