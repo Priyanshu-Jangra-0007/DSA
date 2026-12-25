@@ -198,6 +198,7 @@ java FileName
 | [0486-predict-the-winner](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0836-rectangle-overlap/) | Easy |
 | [0877-stone-game](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0877-stone-game/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0976-largest-perimeter-triangle/) | Easy |
@@ -498,6 +499,7 @@ java FileName
 | [0543-diameter-of-binary-tree](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0965-univalued-binary-tree](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0965-univalued-binary-tree/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -524,6 +526,7 @@ java FileName
 | [0301-remove-invalid-parentheses](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0322-coin-change](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0322-coin-change/) | Medium |
 | [0617-merge-two-binary-trees](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0965-univalued-binary-tree](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0965-univalued-binary-tree/) | Easy |
 | [1096-brace-expansion-ii](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -753,6 +756,7 @@ java FileName
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
