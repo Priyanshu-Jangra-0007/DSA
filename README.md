@@ -189,6 +189,7 @@ java FileName
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -685,6 +686,7 @@ java FileName
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3578-count-partitions-with-max-min-difference-at-most-k/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
