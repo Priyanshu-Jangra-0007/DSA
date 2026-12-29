@@ -370,6 +370,7 @@ java FileName
 | ------- | ------- |
 | [1260-shift-2d-grid](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/1260-shift-2d-grid/) | Easy |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
+| [2211-count-collisions-on-a-road](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2211-count-collisions-on-a-road/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
@@ -406,6 +407,7 @@ java FileName
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2211-count-collisions-on-a-road](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2211-count-collisions-on-a-road/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
@@ -714,6 +716,7 @@ java FileName
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2211-count-collisions-on-a-road](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/2211-count-collisions-on-a-road/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Greedy
