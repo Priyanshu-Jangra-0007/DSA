@@ -43,6 +43,7 @@ java FileName
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0204-count-primes](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0204-count-primes/) | Medium |
 | [1291-sequential-digits](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/1291-sequential-digits/) | Medium |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
@@ -74,6 +75,7 @@ java FileName
 | [0169-majority-element](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0189-rotate-array/) | Medium |
 | [0198-house-robber](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0198-house-robber/) | Medium |
+| [0204-count-primes](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0204-count-primes/) | Medium |
 | [0213-house-robber-ii](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0213-house-robber-ii/) | Medium |
 | [0217-contains-duplicate](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0283-move-zeroes](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0283-move-zeroes/) | Easy |
@@ -200,6 +202,7 @@ java FileName
 | [0069-sqrtx](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0070-climbing-stairs/) | Easy |
 | [0189-rotate-array](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0189-rotate-array/) | Medium |
+| [0204-count-primes](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0204-count-primes/) | Medium |
 | [0319-bulb-switcher](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -302,6 +305,7 @@ java FileName
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0204-count-primes](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0204-count-primes/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/1201-ugly-number-iii/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
@@ -1043,4 +1047,16 @@ java FileName
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0204-count-primes/) | Medium |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0204-count-primes/) | Medium |
+## Prime Number Sieve
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/Priyanshu-Jangra-0007/DSA/tree/main/0204-count-primes/) | Medium |
 <!---LeetCode Topics End-->
